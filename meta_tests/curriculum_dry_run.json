@@ -1,0 +1,16 @@
+[
+    {
+        "leccion_id": "dry_run_correctness",
+        "descripcion": "Una lección simple para verificar la integridad del bucle de entrenamiento.",
+        "configuracion_entorno": {
+            "array_type": "integers",
+            "array_size": 10,
+            "rango_numeros": [0, 100]
+        },
+        "criterio_graduacion": {
+            "metrica": "correctitud",
+            "umbral": 1.0
+        },
+        "pruebas_regresion": []
+    }
+]

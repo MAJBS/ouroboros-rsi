@@ -1,0 +1,31 @@
+# Entornos virtuales
+venv/
+env/
+.env
+.env.local_backup
+
+# Cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de Ouroboros (Memoria y Logs)
+logs/
+architecture_history/
+data_factory/raw_logs/
+data_factory/datasets/
+nucleo/memoria/*.pkl
+nucleo/memoria/*.faiss
+nucleo/memoria/*.json
+meta_guia_estado.pkl
+
+# Archivos generados por los dominios
+dominios/*/hall_of_fame/*.py
+dominios/*/contenders/*.py
+dominios/*/algoritmo_candidato.py
+!dominios/*/hall_of_fame/.gitkeep
+!dominios/*/contenders/.gitkeep
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db

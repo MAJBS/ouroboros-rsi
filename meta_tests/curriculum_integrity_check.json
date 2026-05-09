@@ -1,0 +1,16 @@
+[
+    {
+        "leccion_id": "integrity_check",
+        "descripcion": "Prueba rápida para verificar la integridad del bucle principal.",
+        "configuracion_entorno": {
+            "array_type": "integers",
+            "array_size": 10,
+            "rango_numeros": [0, 100]
+        },
+        "criterio_graduacion": {
+            "metrica": "correctitud",
+            "umbral": 1.0
+        },
+        "pruebas_regresion": []
+    }
+]

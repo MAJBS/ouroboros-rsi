@@ -1,0 +1,17 @@
+# Frameworks de IA y ML
+google-generativeai
+sentence-transformers==2.7.0
+transformers==4.36.2
+torch
+torchvision
+torchaudio
+
+# Utilidades
+python-dotenv
+requests
+numpy
+faiss-cpu
+matplotlib
+rich
+pytest
+scikit-learn
